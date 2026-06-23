@@ -1,4 +1,4 @@
-# 📊 Sustainability Analytics Dashboard
+# Sustainability Analytics Dashboard
 
 [![React/Preact](https://img.shields.io/badge/Preact-10.x-673ab8?style=flat&logo=preact&logoColor=white)](https://preactjs.com/)
 [![Chart.js](https://img.shields.io/badge/Chart.js-4.x-FF6384?style=flat&logo=chartdotjs&logoColor=white)](https://www.chartjs.org/)
@@ -7,13 +7,13 @@
 A lightweight, high-performance web dashboard built with Preact and `bpmn-js`. It connects to the Camunda execution engine to render real-time sustainability metrics, overlaying data directly onto interactive BPMN process diagrams.
 
 This application is **Part 3 of a 3-Tier Architecture**:
-1.  **[Sustainability Extension](Inserisci-Link-Qui):** The Camunda Modeler UI plugin.
-2.  **[Spring Boot Sustainability Engine](Inserisci-Link-Qui):** The Java backend executing the metrics.
+1.  **[Sustainability Extension](https://github.com/FabioBrocs/bpmn-sustainability-engine):** The Camunda Modeler UI plugin.
+2.  **[Spring Boot Sustainability Engine](https://github.com/FabioBrocs/bpmn-sustainability-extension):** The Java backend executing the metrics.
 3.  **Sustainability Analytics Dashboard (This Repo):** The React frontend.
 
 ---
 
-## ✨ Features
+## Features
 
 -   **Interactive BPMN Canvas:** Fetches the deployed XML process automatically. Click on tasks to isolate their specific sustainability data.
 -   **Dynamic Overlays:** Process steps containing sustainability definitions spawn interactive "Leaf" badges indicating recorded metrics.
@@ -24,7 +24,7 @@ This application is **Part 3 of a 3-Tier Architecture**:
 
 ---
 
-## ⚙️ Installation & Usage
+## Installation & Usage
 
 ### Prerequisites
 - Node.js (v16 or higher)
@@ -56,7 +56,7 @@ The application will be available at `http://localhost:8080` (or the port define
 
 ---
 
-## 📖 The Master Dictionary Dependency
+## The Master Dictionary Dependency
 
 Like the Modeler Extension and the Java Backend, this dashboard relies on the shared `sustainability-dictionary.json` file. 
 
@@ -64,5 +64,5 @@ This file powers the sidebar filters, binds the specific icons to the metrics, a
 
 ---
 
-## 📄 License
+## License
 MIT License
