@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sustainability Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body, html { 
+      margin: 0; padding: 0; height: 100%; 
+      font-family: 'Inter', sans-serif; 
+      background-color: #f4f7f6;
+    }
+    
+    #app { height: 100%; }
+    
+    .filter-section { margin-bottom: 24px; }
+    .filter-label { 
+      display: block; font-size: 0.75rem; font-weight: 700; 
+      margin-bottom: 10px; color: #6b7280; text-transform: uppercase; letter-spacing: 0.05em; 
+    }
+    .filter-options { display: flex; flex-wrap: wrap; gap: 8px; }
+    
+    .filter-btn { 
+      padding: 8px 16px; border-radius: 20px; border: 1px solid #d1d5db; 
+      cursor: pointer; font-size: 0.85rem; background: #ffffff; color: #374151; 
+      transition: all 0.2s ease; font-family: 'Inter', sans-serif; font-weight: 600;
+    }
+    .filter-btn:hover { background: #f3f4f6; border-color: #9ca3af; }
+    .filter-btn.active { 
+      background: #28a745; color: white; border-color: #28a745; 
+      box-shadow: 0 4px 6px rgba(40,167,69,0.2); 
+    }
+
+    .highlight-task:not(.djs-connection) .djs-visual > :nth-child(1) {
+      stroke: #28a745 !important;
+      stroke-width: 5px !important;
+      filter: drop-shadow(0px 0px 8px rgba(40, 167, 69, 0.7));
+    }
+
+    .clickable-element { cursor: pointer !important; }
+    
+    .selected-task:not(.djs-connection) .djs-visual > :nth-child(1) {
+      stroke: #0d6efd !important;
+      stroke-width: 5px !important;
+      filter: drop-shadow(0px 0px 8px rgba(13, 110, 253, 0.7));
+    }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+</body>
+</html>
